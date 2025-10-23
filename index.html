@@ -4,19 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>免費上架抖音團購商城｜餐飲酒店專屬代辦</title>
-  <meta name="description" content="免費上架抖音團購商城。$0上架費、7–14日上線、T+7回款。一站式短片＋直播＋團購推廣，幫餐廳酒店即時引流。WhatsApp 即刻查詢：9666 5858。">
-  <meta property="og:title" content="免費上架抖音團購商城｜餐飲酒店專屬代辦">
-  <meta property="og:description" content="搶佔6億流量紅利・讓你的餐廳上榜抖音《吃喝玩樂榜》。$0上架費、7–14日上線、T+7回款。">
-  <meta property="og:type" content="website">
-  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="免費上架抖音團購商城。$0上架費、7–14日上線、T+7回款。一站式短片＋直播＋團購推廣，幫餐廳酒店即時引流。WhatsApp：9666 5858。">
   <style>
     :root{
       --bg:#0b0b0b;
       --card:#121212;
       --muted:#9aa0a6;
       --text:#ffffff;
-      --accent:#e53935; /* 紅 */
-      --accent-2:#00f0a8; /* 螢光綠點綴 */
+      --accent:#25D366; /* WhatsApp 綠 */
+      --accent-2:#00f0a8;
       --max:1100px;
     }
     *{box-sizing:border-box}
@@ -24,15 +20,19 @@
     a{color:inherit;text-decoration:none}
     .wrap{max-width:var(--max);margin:auto;padding:20px}
     header{padding:28px 0 12px;border-bottom:1px solid #242424}
-    .brand{font-size:28px;font-weight:800;letter-spacing:0.02em}
+    .brand{font-size:28px;font-weight:800}
     .sub{color:var(--muted)}
     .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:24px 0}
     .poster{background:var(--card);border:1px solid #242424;border-radius:16px;padding:12px}
-    .poster iframe{width:100%;height:72vh;border:0;border-radius:10px;background:#111}
+    .poster .frame{
+      width:100%;height:82vh;display:flex;align-items:center;justify-content:center;
+      background:#111;border-radius:10px;overflow:hidden;
+    }
+    .poster img{max-width:100%;max-height:100%;object-fit:contain;display:block}
     .poster .dl{display:flex;gap:8px;margin-top:10px}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:14px 18px;border-radius:12px;font-weight:700;border:1px solid transparent;transition:.2s}
-    .btn-primary{background:var(--accent);border-color:var(--accent)}
-    .btn-primary:hover{filter:brightness(1.05)}
+    .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .btn-primary:hover{filter:brightness(1.08)}
     .btn-ghost{border-color:#303030;color:#ddd}
     .kpis,.grid{display:grid;gap:14px}
     .kpis{grid-template-columns:repeat(3,1fr);margin-top:10px}
@@ -45,56 +45,73 @@
     .card{background:var(--card);border:1px solid #242424;border-radius:14px;padding:18px}
     .list{margin:0;padding-left:1.1em}
     .list li{margin:.25rem 0}
-    .cta{position:sticky;bottom:16px;background:linear-gradient(90deg,#e53935, #ff3b30);padding:14px;border-radius:16px;display:flex;gap:14px;align-items:center;justify-content:center;box-shadow:0 6px 30px rgba(229,57,53,.35)}
-    .cta .btn{background:#111;border-color:#111}
     footer{color:#9aa0a6;padding:30px 0;text-align:center;font-size:13px}
+    .badge{display:inline-block;padding:4px 8px;border:1px solid #2b2b2b;border-radius:999px;color:#cbd5e1;font-size:12px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .hero-cta{margin-top:14px}
+    /* 固定底部 WhatsApp bar */
+    .cta-bar{
+      position:fixed;bottom:0;left:0;width:100%;
+      background:var(--accent);
+      color:#fff;text-align:center;padding:12px 10px;
+      font-weight:600;font-size:16px;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      box-shadow:0 -2px 10px rgba(0,0,0,0.4);
+      z-index:1000;
+    }
+    .cta-bar a{
+      background:#fff;color:#075E54;font-weight:700;
+      padding:10px 22px;border-radius:8px;margin-top:6px;
+      display:inline-block;
+    }
+    .cta-bar a:hover{filter:brightness(0.9)}
     @media (max-width:980px){
       .hero{grid-template-columns:1fr}
-      .poster iframe{height:62vh}
+      .poster .frame{height:86vh}
       .grid{grid-template-columns:1fr}
       .kpis{grid-template-columns:1fr 1fr}
     }
-    /* 小細節 */
-    .badge{display:inline-block;padding:4px 8px;border:1px solid #2b2b2b;border-radius:999px;color:#cbd5e1;font-size:12px}
-    .hint{color:#bdbdbd;font-size:13px}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div class="brand">免費上架抖音團購商城</div>
-      <div class="sub">餐飲與酒店專屬・$0 上架｜7–14 日上線｜T+7 回款</div>
+      <div class="sub">餐飲與酒店專屬・$0 上架 ｜ 7–14 日上線 ｜ T+7 回款</div>
     </header>
 
     <section class="hero">
-      <!-- 海報（PDF 置中展示） -->
       <div class="poster">
-        <!-- 把 PDF 檔放同一個資料夾；如有外部網址亦可直接替換 src -->
-        <iframe title="活動海報" src="douyin_flyer_heisei_neonbg_qr.pdf#view=FitH"></iframe>
+        <a class="frame" href="douyin_flyer_heisei_neonbg_qr-1.png" target="_blank" rel="noopener">
+          <img src="douyin_flyer_heisei_neonbg_qr-1.png" alt="抖音團購免費上架 — 海報">
+        </a>
         <div class="dl">
-          <a class="btn btn-ghost" href="douyin_flyer_heisei_neonbg_qr.pdf" download>下載 PDF</a>
-          <a class="btn btn-ghost" href="douyin_flyer_heisei_neonbg_qr.pdf" target="_blank" rel="noopener">在新視窗開啟</a>
+          <a class="btn btn-ghost" href="douyin_flyer_heisei_neonbg_qr-1.png" download>下載海報（PNG）</a>
         </div>
       </div>
 
-      <!-- 右側簡述＋主 CTA -->
       <div>
         <p class="lead">搶佔 <b>6 億＋</b> 流量紅利，讓你的餐廳上榜抖音《吃喝玩樂榜》。免費代辦上架、流程透明、結算安全。</p>
         <div class="kpis">
-          <div class="kpi"><b>HK 300 萬</b><br><span class="hint">香港活躍用戶</span></div>
-          <div class="kpi"><b>7–14 日</b><br><span class="hint">完成上線</span></div>
-          <div class="kpi"><b>T+7</b><br><span class="hint">資金回款</span></div>
+          <div class="kpi"><b>HK 300 萬</b><br><span>香港活躍用戶</span></div>
+          <div class="kpi"><b>7–14 日</b><br><span>完成上線</span></div>
+          <div class="kpi"><b>T+7</b><br><span>資金回款</span></div>
         </div>
-        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn btn-primary" href="https://wa.me/85296665858?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%85%8D%E8%B2%BB%E5%8D%94%E5%8A%A9%E4%B8%8A%E6%9E%B6%E6%8A%96%E9%9F%B3%E5%9C%98%E8%B3%BC" target="_blank" rel="noopener">WhatsApp 一鍵查詢</a>
+        <div class="badges">
           <span class="badge">$0 上架費</span>
           <span class="badge">官方授權渠道</span>
           <span class="badge">短片＋直播＋團購</span>
         </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary"
+             href="https://wa.me/85296665858?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%85%8D%E8%B2%BB%E5%8D%94%E5%8A%A9%E4%B8%8A%E6%9E%B6%E6%8A%96%E9%9F%B3%E5%9C%98%E8%B3%BC"
+             target="_blank" rel="noopener">
+            WhatsApp 一鍵查詢
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- 詳情區塊 -->
     <section class="sec">
       <div class="grid">
         <div class="card">
@@ -115,26 +132,27 @@
             <li>7–14 日完成上架</li>
             <li>T+7 回款入帳</li>
           </ol>
-          <p class="hint" style="margin-top:10px">開放範圍：只限香港及澳門地區｜適用類別：餐廳／酒店／旅遊景點</p>
+          <p style="color:#9aa0a6;margin-top:10px">
+            開放範圍：只限香港及澳門地區｜適用類別：餐廳／酒店／旅遊景點
+          </p>
         </div>
       </div>
     </section>
-
-    <!-- 強 CTA（固定在底，手機特別好按） -->
-    <div class="cta">
-      <div>即刻用 WhatsApp 聯絡：<b>9666 5858</b>（Gentle Hui 許先生）</div>
-      <a class="btn" href="https://wa.me/85296665858?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%85%8D%E8%B2%BB%E5%8D%94%E5%8A%A9%E4%B8%8A%E6%9E%B6%E6%8A%96%E9%9F%B3%E5%9C%98%E8%B3%BC" target="_blank" rel="noopener" aria-label="以 WhatsApp 查詢">
-        打開 WhatsApp 查詢
-      </a>
-    </div>
 
     <footer>
       © <span id="y"></span> Gentle — 免費上架抖音團購商城（餐飲酒店專屬代辦）
     </footer>
   </div>
 
+  <!-- 固定 WhatsApp 底部 bar -->
+  <div class="cta-bar">
+    立即免費登記評估與代辦！Gentle 許正道 ｜ WhatsApp：9666 5858
+    <a href="https://wa.me/85296665858?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%85%8D%E8%B2%BB%E5%8D%94%E5%8A%A9%E4%B8%8A%E6%9E%B6%E6%8A%96%E9%9F%B3%E5%9C%98%E8%B3%BC" target="_blank" rel="noopener">
+      打開 WhatsApp 查詢
+    </a>
+  </div>
+
   <script>
-    // 年份
     document.getElementById('y').textContent = new Date().getFullYear();
   </script>
 </body>
